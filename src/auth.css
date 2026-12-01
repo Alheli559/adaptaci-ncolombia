@@ -49,3 +49,10 @@ a.navb{text-decoration:none}
 .fp-btn{background:#003893}.fp-btn:hover{background:#0b46aa}
 .fp-btn.sec{background:#fff;color:#003893;border:1px solid #003893}.fp-btn.sec:hover{background:#e1eaff}
 .fp-link{color:#003893}
+
+/* Fondo del login: paisaje de Colombia */
+.fp-auth{background:linear-gradient(rgba(0,30,80,.18),rgba(0,30,80,.18)),url('./assets/login-fondo.webp') center/cover no-repeat fixed}
+.fp-card{box-shadow:0 18px 50px rgba(0,30,80,.35)}
+/* Tarjeta del login semitransparente (efecto vidrio) para que se vea el fondo */
+.fp-card{background:rgba(255,255,255,.74);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.65)}
+.fp-card .fp-sub,.fp-card .fp-link{color:#1a2a4d}
